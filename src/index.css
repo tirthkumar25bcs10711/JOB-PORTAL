@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Custom styles can be added here if needed, but we use Tailwind for everything */
+body {
+  @apply bg-gray-50 text-gray-900 font-sans;
+}
